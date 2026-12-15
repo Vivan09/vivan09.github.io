@@ -3,46 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VoMu Games</title>
-  <meta name="description" content="VoMu Games is an independent mobile game studio. VoMu Trend Hunter is its internal keyword research tool.">
-  <link rel="stylesheet" href="style.css">
+  <title>VoMu Games — Independent Mobile Game Studio</title>
+  <meta name="description" content="Explore Android games by VoMu Games, from El Drifto and Boykisser Clicker to Meme Case. Find our games on Google Play.">
+  <link rel="icon" href="assets/cat.png">
+  <link rel="stylesheet" href="home.css">
 </head>
-<body>
+<body id="top">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/cat.png" width="46" height="41" alt="">VoMu Games</a>
+    <nav aria-label="Main"><a href="#games">Games</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></nav>
+    <a class="store" href="https://play.google.com/store/apps/dev?id=5567008771630084684">
+      <svg width="19" height="21" viewBox="0 0 20 22" aria-hidden="true"><path fill="#48bcff" d="M1 1L11 11 1 21Z"/><path fill="#41dc98" d="M1 1Q2 0 4 1L15 7 11 11Z"/><path fill="#ff5364" d="M1 21Q2 22 4 21L15 15 11 11Z"/><path fill="#ffcf40" d="M11 11L15 7 19 9.5Q21 11 19 12.5L15 15Z"/></svg>
+      Google Play
+    </a>
+  </div>
+</header>
 <main>
-  <header>
-    <h1>VoMu Games</h1>
-    <p>Independent mobile game studio</p>
-    <nav>
-      <a href="https://play.google.com/store/apps/dev?id=5567008771630084684">Our games on Google Play</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </nav>
-  </header>
-
-  <p>We make small, fast mobile games around memes and internet trends that players are already searching for.</p>
-
-  <section class="card" id="trend-hunter">
-    <h2>VoMu Trend Hunter</h2>
-    <p>VoMu Trend Hunter is the studio's internal research tool. It helps us decide what game to make next by checking whether people actually search for a trend.</p>
-    <ul>
-      <li>It watches public trend sources: Google Trends, YouTube, Reddit, TikTok, Twitch and Roblox.</li>
-      <li>It checks Google Play search suggestions and the games that already exist for a name.</li>
-      <li>With the account owner's permission, it reads keyword search-volume estimates (Keyword Planner) from the studio's own Google Ads account through the Google Ads API.</li>
-    </ul>
-    <p>The tool only reads keyword planning data. It does not create, change or pause campaigns or ads, and it does not touch billing. It is used only by the studio owner and is not offered to other people.</p>
-    <p>How the tool handles Google user data is described in the <a href="privacy.html">Privacy Policy</a>.</p>
+  <section class="hero">
+    <div class="wrap stage">
+      <div>
+        <h1>VoMu <span>Games</span></h1>
+        <p>Independent mobile game studio</p>
+        <a class="button" href="#games">Explore games <svg width="21" height="21" viewBox="0 0 21 21" fill="currentColor" aria-hidden="true"><path d="M9 2h3v11h3v-3h3V7h3v4h-3v3h-3v3h-3v3H9v-3H6v-3H3v-3H0V7h3v3h3v3h3Z"/></svg></a>
+      </div>
+      <div class="mascot" aria-hidden="true"><i></i><i></i><i></i><i></i><img src="assets/cat.png" alt=""></div>
+    </div>
   </section>
-
-  <section class="card" id="games">
-    <h2>Game privacy policies</h2>
-    <ul>
-      <li><a href="boykisser-clicker-privacy.html">Boykisser Clicker</a></li>
-      <li><a href="el-drifto-privacy.html">El Drifto: Bus Drift Simulator</a></li>
-    </ul>
+  <section class="wrap catalog" id="games">
+    <div class="row"><h2>Our games</h2><a href="https://play.google.com/store/apps/dev?id=5567008771630084684">View all on Google Play <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    <div class="grid">
+      <a class="game" href="https://play.google.com/store/apps/details?id=com.VoMuGames.ElDrifto" aria-label="El Drifto: Bus Drift Simulator on Google Play">
+        <img class="cover" src="assets/ElDrifto-cover.png" width="820" height="400" alt="">
+        <div><img src="assets/ElDrifto-icon.png" width="48" height="48" alt=""><h3>El Drifto: Bus Drift Simulator</h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+      </a>
+      <a class="game" href="https://play.google.com/store/apps/details?id=com.VomuGames.BoykisserClicker" aria-label="Boykisser Clicker on Google Play">
+        <img class="cover" src="assets/BoykisserClicker-cover.png" width="820" height="400" alt="">
+        <div><img src="assets/BoykisserClicker-icon.png" width="48" height="48" alt=""><h3>Boykisser Clicker</h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+      </a>
+      <a class="game" href="https://play.google.com/store/apps/details?id=com.VoMuGames.ShedevroStandoff" aria-label="Meme Case: Nextbot Simulator on Google Play">
+        <img class="cover" src="assets/ShedevroStandoff-cover.png" width="820" height="400" alt="">
+        <div><img src="assets/ShedevroStandoff-icon.jpg" width="48" height="48" alt=""><h3>Meme Case: Nextbot Simulator</h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+      </a>
+      <a class="game" href="https://play.google.com/store/apps/details?id=com.VoMuGames.ThrowFoodForAnimals" aria-label="Throw Food For Animals on Google Play">
+        <img class="cover" src="assets/ThrowFoodForAnimals-cover.png" width="820" height="400" alt="" loading="lazy">
+        <div><img src="assets/ThrowFoodForAnimals-icon.png" width="48" height="48" alt=""><h3>Throw Food For Animals</h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+      </a>
+      <a class="game" href="https://play.google.com/store/apps/details?id=com.VoMuGames.NextbotCase" aria-label="Brainrot Nextbot Case Opener on Google Play">
+        <img class="cover" src="assets/NextbotCase-cover.png" width="820" height="400" alt="" loading="lazy">
+        <div><img src="assets/NextbotCase-icon.png" width="48" height="48" alt=""><h3>Brainrot Nextbot Case Opener</h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+      </a>
+      <a class="game" href="https://play.google.com/store/apps/details?id=com.VomuGames.BrainrotRoyale" aria-label="Brainrot Royale: Meme Battle on Google Play">
+        <img class="cover" src="assets/BrainrotRoyale-cover.png" width="820" height="400" alt="" loading="lazy">
+        <div><img src="assets/BrainrotRoyale-icon.png" width="48" height="48" alt=""><h3>Brainrot Royale: Meme Battle</h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+      </a>
+      <a class="game" href="https://play.google.com/store/apps/details?id=com.VoMuGames.TalkingBrBrPatapim" aria-label="My Talking Brr Brr Patapim on Google Play">
+        <img class="cover" src="assets/TalkingBrBrPatapim-cover.png" width="820" height="400" alt="" loading="lazy">
+        <div><img src="assets/TalkingBrBrPatapim-icon.png" width="48" height="48" alt=""><h3>My Talking Brr Brr Patapim</h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+      </a>
+      <a class="game" href="https://play.google.com/store/apps/details?id=com.VoMuGames.TalkingTungTungSahur" aria-label="My Tung Tung Sahur on Google Play">
+        <img class="cover" src="assets/TalkingTungTungSahur-cover.png" width="820" height="400" alt="" loading="lazy">
+        <div><img src="assets/TalkingTungTungSahur-icon.png" width="48" height="48" alt=""><h3>My Tung Tung Sahur</h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+      </a>
+      <a class="game" href="https://play.google.com/store/apps/details?id=com.VoMuGame.RonaldoSiuu" aria-label="Ronaldo Siuu on Google Play">
+        <img class="cover" src="assets/RonaldoSiuu-cover.png" width="820" height="400" alt="" loading="lazy">
+        <div><img src="assets/RonaldoSiuu-icon.png" width="48" height="48" alt=""><h3>Ronaldo Siuu</h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+      </a>
+    </div>
   </section>
-
-  <footer>
-    Contact: <a href="mailto:vomu.0685@gmail.com">vomu.0685@gmail.com</a>
-  </footer>
 </main>
+<footer>
+  <div class="wrap foot">
+    <div><a class="brand" href="#top"><img src="assets/cat.png" width="46" height="41" alt="">VoMu Games</a><p>© VoMu Games</p></div>
+    <section id="privacy">
+      <h2>Privacy policies</h2>
+      <a href="boykisser-clicker-privacy.html">Boykisser Clicker</a>
+      <a href="el-drifto-privacy.html">El Drifto: Bus Drift Simulator</a>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <a href="mailto:vomu.0685@gmail.com">vomu.0685@gmail.com</a>
+    </section>
+  </div>
+</footer>
 </body>
 </html>
